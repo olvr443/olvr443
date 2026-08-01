@@ -1,7 +1,7 @@
 ## Oliver Felix
 
-Web developer specializing in real-time 3D and interactive frontend engineering.
+Frontend engineer specialising in real-time 3D rendering and interactive graphics.
 
-**I work on** WebGL/GLSL shader development, React Three Fiber, procedural animation, and robotics.
+**Core:** WebGL/GLSL shader development, React Three Fiber, procedural animation, and robotics.
 
-Background in 3D visualization (3ds Max, V-Ray) now working to real-time browser rendering — instanced geometry, custom materials, GPU-driven effects.
+Also on 3D visualisation (3ds Max, V-Ray), now to real-time browser rendering — instanced geometry, custom materials, and GPU-driven effects.
