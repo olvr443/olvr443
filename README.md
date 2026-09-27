@@ -1,7 +1,5 @@
 ## Oliver Felix
 
-**Frontend Engineer — Real-Time 3D & Interactive Graphics**
+**Frontend Engineer**
 
-Specialises in real-time rendering for the browser — WebGL/GLSL shaders, React Three Fiber, animation, and GPU-driven effects.
-
-Originating in 3D visualisation with 3ds Max and V-Ray, with expertise since extended into real-time, browser-based rendering pipelines.
+Working with web and animation.<br />Also building useful things — check out [PresSheet](https://github.com/olvr443/PresSheet/releases/tag/v1.0.0).
